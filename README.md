@@ -13,7 +13,7 @@ Users can explore property listings, view detailed property information and loca
 
 ## 🌐 Live Demo
 
-🔗 **Explore Thikana:** https://thikana-qndb.onrender.com
+🔗 **Explore Thikana:** https://thikana-qndb.onrender.com/listings
 
 <br>
 
